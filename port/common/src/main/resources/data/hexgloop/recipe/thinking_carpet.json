@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "CDC",
+    " C "
+  ],
+  "key": {
+    "C": "#minecraft:wool_carpets",
+    "D": "hexcasting:amethyst_dust"
+  },
+  "result": {
+    "id": "hexgloop:thinking_carpet",
+    "count": 4
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_casting_ring",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:casting_ring"
+  },
+  "name": "hexgloop.entry.casting_ring",
+  "sort_number": 2,
+  "x": 0,
+  "y": 0,
+  "load_condition": {
+    "type": "modonomicon:mod_loaded",
+    "mod_id": "curios"
+  },
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:curios"
+  },
+  "hide_while_locked": true,
+  "pages": [
+    {
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "page_0",
+      "text": "guide.hexgloop.casting_ring.0",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "page_1",
+      "text": "guide.hexgloop.casting_ring.1",
+      "title1": "",
+      "recipe_id_1": "hexgloop:casting_ring",
+      "type": "modonomicon:crafting_recipe"
+    }
+  ]
+}

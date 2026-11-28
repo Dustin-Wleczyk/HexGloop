@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " PC",
+    " BP",
+    "P  "
+  ],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "B": "minecraft:blue_ice",
+    "P": "minecraft:packed_ice"
+  },
+  "result": {
+    "id": "hexgloop:ice_staff"
+  }
+}

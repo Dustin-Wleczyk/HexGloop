@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SRS",
+    "RCR",
+    "SRS"
+  ],
+  "key": {
+    "S": "hexcasting:slate_block",
+    "C": "hexcasting:charged_amethyst",
+    "R": "minecraft:redstone"
+  },
+  "result": {
+    "id": "hexgloop:wave_locus"
+  }
+}

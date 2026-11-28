@@ -1,0 +1,61 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:basics/hexgloop_gloopytweaks_client",
+  "category": "hexcasting:basics",
+  "icon": {
+    "id": "hexcasting:spellbook"
+  },
+  "name": "hexgloop.entry.gloopytweaks_client",
+  "sort_number": 103,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "id": "page_0",
+      "type": "hexcasting:manual_pattern",
+      "title": "guide.hexgloop.gloopy_client.example",
+      "input": "",
+      "output": "",
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "text": "guide.hexgloop.gloopy_client.0",
+      "patterns": [
+        {
+          "startdir": "SOUTH_EAST",
+          "signature": "deaqq"
+        }
+      ]
+    },
+    {
+      "id": "page_1",
+      "type": "hexcasting:formatted_text",
+      "title": "",
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:wnboi",
+        "type": "hexcasting:guide_visibility"
+      },
+      "text": "guide.hexgloop.gloopy_client.1"
+    },
+    {
+      "id": "page_2",
+      "type": "hexcasting:formatted_text",
+      "title": "",
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "text": "guide.hexgloop.gloopy_client.2"
+    }
+  ]
+}

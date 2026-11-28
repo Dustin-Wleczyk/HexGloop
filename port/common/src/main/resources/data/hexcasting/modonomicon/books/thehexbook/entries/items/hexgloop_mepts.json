@@ -1,0 +1,46 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "hexgloop:mept_log"
+  },
+  "id": "hexcasting:items/hexgloop_mepts",
+  "load_condition": {
+    "mod_id": "hexgloop",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hexgloop.entry.mepts",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexgloop.items.mepts.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe": "hexgloop:mept_log",
+      "text": "guide.hexgloop.items.mepts.1.text",
+      "type": "hexgloop:gloopcipe"
+    }
+  ],
+  "sort_number": 11,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

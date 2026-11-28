@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "IGI",
+    "SAS"
+  ],
+  "key": {
+    "C": "minecraft:copper_block",
+    "I": "minecraft:copper_ingot",
+    "G": "minecraft:glowstone",
+    "S": "hexcasting:slate_block",
+    "A": "hexcasting:charged_amethyst"
+  },
+  "result": {
+    "id": "hexgloop:accelerator"
+  }
+}

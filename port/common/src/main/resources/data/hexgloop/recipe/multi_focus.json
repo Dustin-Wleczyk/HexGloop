@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "LFL",
+    "FGF",
+    "LFL"
+  ],
+  "key": {
+    "F": "hexcasting:charged_amethyst",
+    "G": "hexgloop:gloop",
+    "L": "minecraft:glowstone_dust"
+  },
+  "result": {
+    "id": "hexgloop:multi_focus"
+  }
+}

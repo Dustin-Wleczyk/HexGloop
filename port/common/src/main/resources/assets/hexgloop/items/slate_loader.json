@@ -1,0 +1,14 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "hexgloop:has_written_pattern",
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "hexgloop:item/slate_loader_activated"
+    },
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "hexgloop:item/slate_loader"
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:chest"
+  },
+  "id": "hexcasting:patterns/hexgloop_hotbar",
+  "load_condition": {
+    "mod_id": "hexgloop",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hexgloop.entry.hotbar",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:get_hotbar_slot",
+      "input": "",
+      "op_id": "hexgloop:get_hotbar_slot",
+      "output": "guide.hexgloop.patterns.hotbar.0.output",
+      "text": "guide.hexgloop.patterns.hotbar.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:set_hotbar_slot",
+      "input": "guide.hexgloop.patterns.hotbar.1.input",
+      "op_id": "hexgloop:set_hotbar_slot",
+      "output": "",
+      "text": "guide.hexgloop.patterns.hotbar.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:swap_hotbar_slot",
+      "input": "",
+      "op_id": "hexgloop:swap_hotbar_slot",
+      "output": "",
+      "text": "guide.hexgloop.patterns.hotbar.2.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 7,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

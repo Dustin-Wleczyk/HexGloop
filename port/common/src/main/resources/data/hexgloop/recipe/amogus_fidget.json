@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ROY",
+    "YGL",
+    "B P"
+  ],
+  "key": {
+    "L": "hexgloop:gloop",
+    "R": "minecraft:red_dye",
+    "O": "minecraft:orange_dye",
+    "Y": "minecraft:yellow_dye",
+    "G": "minecraft:lime_dye",
+    "B": "minecraft:light_blue_dye",
+    "P": "minecraft:magenta_dye"
+  },
+  "result": {
+    "id": "hexgloop:rainbow_amogus_fidget"
+  }
+}

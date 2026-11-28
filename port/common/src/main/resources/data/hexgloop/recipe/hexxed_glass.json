@@ -1,0 +1,9 @@
+{
+  "cookingtime": 200,
+  "experience": 0.1,
+  "ingredient": "hexcasting:amethyst_dust_block",
+  "result": {
+    "id": "hexgloop:hexxed_glass"
+  },
+  "type": "minecraft:smelting"
+}

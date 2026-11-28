@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " S ",
+    "SCS",
+    " G "
+  ],
+  "key": {
+    "S": "hexcasting:slate",
+    "C": "minecraft:chest",
+    "G": "hexgloop:gloop"
+  },
+  "result": {
+    "id": "hexgloop:gloopy_slate_chest"
+  }
+}

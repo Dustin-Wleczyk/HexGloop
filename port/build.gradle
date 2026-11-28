@@ -1,0 +1,42 @@
+plugins { id 'hex.acceptance' }
+version = '1.19.2-0.2.1b+26.3.1'
+
+evaluationDependsOn('common')
+def commonSources = project('common').sourceSets.main
+sourceSets.main {
+    java.setSrcDirs(['neoforge/src/main/java'])
+    kotlin.setSrcDirs(['neoforge/src/main/kotlin'])
+    resources.setSrcDirs(['common/src/main/resources', 'neoforge/src/main/resources'])
+}
+tasks.named('compileKotlin') {
+    source(sourceSets.main.java)
+}
+dependencies {
+    compileOnly project('common')
+    compileOnly 'com.samsthenerd.wnboi:wnboi-neoforge:0.0.4+26.3.1.sha256-763f02b05108'
+}
+neoForge.mods.named('hexgloop') { sourceSet commonSources }
+tasks.named('jar', Jar) {
+    from commonSources.output.classesDirs
+    duplicatesStrategy = DuplicatesStrategy.FAIL
+}
+tasks.named('runAcceptanceServer') {
+    classpathProvider.setFrom(configurations.runtimeClasspath)
+}
+
+dependencies {
+    compileOnly('com.klikli_dev:modonomicon-26.3-neoforge:2.23.1') { transitive = false }
+}
+
+repositories {
+    maven {
+        url = 'https://maven.theillusivec4.top/'
+        content { includeGroup('top.theillusivec4.curios') }
+    }
+}
+dependencies {
+    compileOnly('top.theillusivec4.curios:curios-neoforge:17.0.0-beta.3+26.3:api') { transitive = false }
+}
+
+// Ship the corresponding project and asset notices with this addon.
+tasks.named('jar', Jar) { from('COPYING', 'ASSET-CREDITS.md') }

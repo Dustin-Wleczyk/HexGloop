@@ -1,0 +1,17 @@
+{
+  "type": "hexgloop:casting_potion",
+  "input": {
+    "item": "#c:potions/bottle",
+    "potion_contents": {
+      "potions": "minecraft:thick"
+    }
+  },
+  "reagent": {
+    "item": {
+      "neoforge:ingredient_type": "hexgloop:pigment"
+    }
+  },
+  "output": {
+    "id": "hexgloop:casting_potion"
+  }
+}

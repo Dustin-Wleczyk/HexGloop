@@ -1,0 +1,95 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_casters_coin",
+  "name": "item.hexgloop.casters_coin",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:casters_coin"
+  },
+  "sort_number": 3,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "description",
+      "title": "",
+      "text": "hexgloop.page.casters_coin.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipe",
+      "title1": "",
+      "recipe_id_1": "hexgloop:casters_coin",
+      "text": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:compare_item_bound_caster",
+      "op_id": "hexgloop:compare_item_bound_caster",
+      "input": "entity",
+      "output": "boolean",
+      "text": "hexgloop.page.casters_coin.2",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:cooler_compare_item_bound_caster",
+      "op_id": "hexgloop:cooler_compare_item_bound_caster",
+      "input": "entity, entity",
+      "output": "boolean",
+      "text": "hexgloop.page.casters_coin.3",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:get_item_bound_caster",
+      "op_id": "hexgloop:get_item_bound_caster",
+      "input": "",
+      "output": "string",
+      "text": "hexgloop.page.casters_coin.4",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:moreiotas"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:cooler_get_item_bound_caster",
+      "op_id": "hexgloop:cooler_get_item_bound_caster",
+      "input": "entity",
+      "output": "string",
+      "text": "hexgloop.page.casters_coin.5",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:moreiotas"
+      }
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "hexgloop:charged_amethyst_block"
+  },
+  "id": "hexcasting:items/hexgloop_misc_blocks",
+  "load_condition": {
+    "mod_id": "hexgloop",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hexgloop.entry.misc_blocks",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexgloop.items.misc_blocks.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "hexgloop:hexxed_glass",
+      "text": "",
+      "title1": "",
+      "type": "modonomicon:smelting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "recipe_id_1": "hexgloop:charged_amethyst_block",
+      "text": "guide.hexgloop.items.misc_blocks.2.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe_id_1": "hexgloop:slate_lamp",
+      "text": "guide.hexgloop.items.misc_blocks.3.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "recipe_id_1": "hexgloop:thinking_carpet",
+      "text": "guide.hexgloop.items.misc_blocks.4.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_5",
+      "recipe_id_1": "hexgloop:enlightenment_gate",
+      "text": "guide.hexgloop.items.misc_blocks.5.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_6",
+      "recipe_id_1": "hexgloop:enlightenment_bridge",
+      "text": "guide.hexgloop.items.misc_blocks.6.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    }
+  ],
+  "sort_number": 7,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

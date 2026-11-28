@@ -1,0 +1,15 @@
+{
+  "type": "hexgloop:casting_potion",
+  "input": {
+    "item": "#c:potions/bottle",
+    "potion_contents": {
+      "potions": "minecraft:thick"
+    }
+  },
+  "reagent": {
+    "item": "hexcasting:amethyst_dust"
+  },
+  "output": {
+    "id": "hexgloop:casting_potion"
+  }
+}

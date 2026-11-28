@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "hexgloop:item/dyeable_staff/darkoakstaff",
+    "layer1": "hexgloop:item/dyeable_staff/darkoakdeco"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " SC",
+    " KS",
+    "B  "
+  ],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "B": "minecraft:quartz",
+    "K": "minecraft:quartz_block",
+    "S": "minecraft:quartz_slab"
+  },
+  "result": {
+    "id": "hexgloop:quartz_staff"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "hexgloop:block/gloopy_slate_chest",
+  "textures": {
+    "0": "hexgloop:item/chest/gloopy_slate_chest",
+    "particle": "hexgloop:item/chest/gloopy_slate_chest"
+  }
+}

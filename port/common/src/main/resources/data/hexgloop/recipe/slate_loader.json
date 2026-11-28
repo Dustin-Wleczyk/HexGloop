@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SFS",
+    "CDC",
+    "SSS"
+  ],
+  "key": {
+    "S": "hexcasting:slate",
+    "D": "minecraft:dispenser",
+    "F": "hexcasting:focus",
+    "C": "hexcasting:charged_amethyst"
+  },
+  "result": {
+    "id": "hexgloop:slate_loader"
+  }
+}

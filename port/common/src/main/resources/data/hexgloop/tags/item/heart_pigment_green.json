@@ -1,0 +1,38 @@
+{
+  "values": [
+    "minecraft:lime_dye",
+    "minecraft:green_dye",
+    {
+      "id": "#c:green_dye",
+      "required": false
+    },
+    {
+      "id": "#c:green_dyes",
+      "required": false
+    },
+    {
+      "id": "#forge:dyes/green",
+      "required": false
+    },
+    {
+      "id": "#c:lime_dye",
+      "required": false
+    },
+    {
+      "id": "#c:lime_dyes",
+      "required": false
+    },
+    {
+      "id": "#forge:dyes/lime",
+      "required": false
+    },
+    {
+      "id": "#c:dyes/lime",
+      "required": false
+    },
+    {
+      "id": "#c:dyes/green",
+      "required": false
+    }
+  ]
+}

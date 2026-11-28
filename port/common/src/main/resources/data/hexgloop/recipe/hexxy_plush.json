@@ -1,0 +1,16 @@
+{
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "P": "minecraft:purple_wool",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    "PPP",
+    "SCS",
+    "PPP"
+  ],
+  "result": {
+    "id": "hexgloop:hexxy_plush"
+  },
+  "type": "minecraft:crafting_shaped"
+}

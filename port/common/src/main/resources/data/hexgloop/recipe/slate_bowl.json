@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "S S",
+    " S "
+  ],
+  "key": {
+    "S": "hexcasting:slate"
+  },
+  "result": {
+    "count": 4,
+    "id": "hexgloop:slate_bowl"
+  }
+}

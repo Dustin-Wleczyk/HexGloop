@@ -1,0 +1,19 @@
+{
+  "type": "hexgloop:data_glooping",
+  "ingredients": [
+    {
+      "ingredient": "hexcasting:charged_amethyst",
+      "count": 1
+    },
+    {
+      "ingredient": "minecraft:egg",
+      "count": 1
+    },
+    {
+      "ingredient": "#minecraft:logs",
+      "count": 1
+    }
+  ],
+  "result": "hexgloop:mept_log",
+  "priority": 5
+}

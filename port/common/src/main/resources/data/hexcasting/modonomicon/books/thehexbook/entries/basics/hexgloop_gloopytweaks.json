@@ -1,0 +1,45 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:basics/hexgloop_gloopytweaks",
+  "category": "hexcasting:basics",
+  "icon": {
+    "id": "hexcasting:staff/dark_oak",
+    "components": {
+      "minecraft:dyed_color": 8439583
+    }
+  },
+  "name": "hexgloop.entry.gloopytweaks",
+  "sort_number": 102,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "page_0",
+      "title": "",
+      "text": "guide.hexgloop.basics.gloopytweaks.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "page_1",
+      "title": "",
+      "text": "guide.hexgloop.basics.gloopytweaks.1",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ]
+}

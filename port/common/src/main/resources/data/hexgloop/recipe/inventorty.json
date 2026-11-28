@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "M M",
+    "EWE",
+    "MCM"
+  ],
+  "key": {
+    "M": "minecraft:phantom_membrane",
+    "E": "minecraft:ender_eye",
+    "W": "hexgloop:mept_log",
+    "C": "minecraft:chest"
+  },
+  "result": {
+    "id": "hexgloop:inventorty"
+  }
+}

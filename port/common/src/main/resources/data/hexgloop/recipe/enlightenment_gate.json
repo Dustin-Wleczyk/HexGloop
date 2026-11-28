@@ -1,0 +1,16 @@
+{
+  "key": {
+    "D": "hexcasting:amethyst_dust",
+    "P": "minecraft:phantom_membrane"
+  },
+  "pattern": [
+    " D ",
+    "DPD",
+    " D "
+  ],
+  "result": {
+    "count": 4,
+    "id": "hexgloop:enlightenment_gate"
+  },
+  "type": "minecraft:crafting_shaped"
+}

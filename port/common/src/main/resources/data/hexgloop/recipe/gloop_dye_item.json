@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GDG",
+    "DAD",
+    "GDG"
+  ],
+  "key": {
+    "G": "hexgloop:gloop",
+    "D": "#c:dyes",
+    "A": "hexcasting:amethyst_dust"
+  },
+  "result": {
+    "id": "hexgloop:gloop_dye"
+  }
+}

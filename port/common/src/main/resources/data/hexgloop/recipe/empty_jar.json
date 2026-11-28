@@ -1,0 +1,15 @@
+{
+  "key": {
+    "G": "minecraft:glass",
+    "S": "hexcasting:slate"
+  },
+  "pattern": [
+    "GSG",
+    "G G",
+    "GGG"
+  ],
+  "result": {
+    "id": "hexgloop:empty_jar"
+  },
+  "type": "minecraft:crafting_shaped"
+}

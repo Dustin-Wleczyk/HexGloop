@@ -1,0 +1,16 @@
+{
+  "key": {
+    "A": "minecraft:amethyst_shard",
+    "G": "minecraft:glowstone_dust",
+    "S": "hexcasting:slate_block"
+  },
+  "pattern": [
+    "SGS",
+    "GAG",
+    "SGS"
+  ],
+  "result": {
+    "id": "hexgloop:slate_lamp"
+  },
+  "type": "minecraft:crafting_shaped"
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SSN",
+    "SGS",
+    "YSS"
+  ],
+  "key": {
+    "S": "hexcasting:slate",
+    "N": "minecraft:netherite_ingot",
+    "G": "hexgloop:hexxed_glass",
+    "Y": "hexgloop:synchronous_gloop"
+  },
+  "result": {
+    "id": "hexgloop:hand_mirror"
+  }
+}

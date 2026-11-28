@@ -1,0 +1,81 @@
+{
+  "category": "hexcasting:greatwork",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "mod:hexgloop",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "hexgloop:mind_pedestal"
+  },
+  "id": "hexcasting:greatwork/hexgloop_item_flaying",
+  "load_condition": {
+    "mod_id": "hexgloop",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hexgloop.entry.item_flaying",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexgloop.greatwork.item_flaying.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "hexgloop:mind_pedestal",
+      "text": "",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "text": "guide.hexgloop.greatwork.item_flaying.2.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_3",
+      "recipe": "hexgloop:mind_jar",
+      "text": "",
+      "type": "hexgloop:itemflay"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_4",
+      "recipe_id_1": "hexgloop:empty_jar",
+      "text": "",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    }
+  ],
+  "sort_number": 6,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

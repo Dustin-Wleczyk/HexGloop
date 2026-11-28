@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "  C",
+    " C ",
+    "A  "
+  ],
+  "key": {
+    "A": "hexcasting:amethyst_dust",
+    "C": "minecraft:copper_ingot"
+  },
+  "result": {
+    "id": "hexgloop:copper_pen_fidget"
+  }
+}

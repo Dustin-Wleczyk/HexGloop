@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "hexcasting:amethyst_dust",
+    "#hexgloop:heart_pigment_green",
+    "#hexgloop:heart_pigment_green",
+    "#hexgloop:heart_pigment_green",
+    "#hexgloop:heart_pigment_green",
+    "#hexgloop:heart_pigment_pink",
+    "#hexgloop:heart_pigment_pink",
+    "#hexgloop:heart_pigment_pink",
+    "#hexgloop:heart_pigment_pink"
+  ],
+  "result": {
+    "id": "hexgloop:heart_pigment"
+  }
+}

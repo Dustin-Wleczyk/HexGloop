@@ -1,0 +1,59 @@
+{
+  "category": "hexcasting:items",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "hexgloop:pedestal"
+  },
+  "id": "hexcasting:items/hexgloop_pedestals",
+  "load_condition": {
+    "mod_id": "hexgloop",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "block.hexgloop.pedestal",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexgloop.items.pedestals.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_1",
+      "recipe_id_1": "hexgloop:pedestal",
+      "text": "guide.hexgloop.items.pedestals.1.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_2",
+      "recipe_id_1": "hexgloop:mirror_pedestal",
+      "text": "guide.hexgloop.items.pedestals.2.text",
+      "title1": "",
+      "type": "modonomicon:crafting_recipe"
+    }
+  ],
+  "sort_number": 11,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

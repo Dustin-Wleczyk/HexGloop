@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DG"
+  ],
+  "key": {
+    "D": "hexcasting:directrix/empty",
+    "G": "hexgloop:synchronous_gloop"
+  },
+  "result": {
+    "id": "hexgloop:syncetrix"
+  }
+}

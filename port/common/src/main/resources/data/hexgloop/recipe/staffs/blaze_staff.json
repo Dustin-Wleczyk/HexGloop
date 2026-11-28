@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " PC",
+    " BP",
+    "B  "
+  ],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "B": "minecraft:blaze_rod",
+    "P": "minecraft:blaze_powder"
+  },
+  "result": {
+    "id": "hexgloop:blaze_staff"
+  }
+}

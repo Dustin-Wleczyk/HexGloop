@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SBH",
+    " CB",
+    "S S"
+  ],
+  "key": {
+    "H": "hexgloop:heart_pigment",
+    "B": "hexcasting:slate_block",
+    "S": "hexcasting:slate",
+    "C": "hexcasting:charged_amethyst"
+  },
+  "result": {
+    "id": "hexgloop:lovely_staff"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_casting_frog",
+  "name": "item.hexgloop.casting_frog",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:casting_frog"
+  },
+  "sort_number": 11,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "description",
+      "title": "",
+      "text": "hexgloop.page.casting_frog.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipe",
+      "title1": "",
+      "recipe_id_1": "hexgloop:casting_frog",
+      "text": "hexgloop.page.casting_frog.craft",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:craft/casting_frog",
+      "op_id": "hexgloop:craft/casting_frog",
+      "input": "entity, [pattern]",
+      "output": "",
+      "text": "hexgloop.page.casting_frog.teach",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:frog_eat",
+      "op_id": "hexgloop:frog_eat",
+      "input": "entity",
+      "output": "",
+      "text": "hexgloop.page.casting_frog.eat",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ]
+}

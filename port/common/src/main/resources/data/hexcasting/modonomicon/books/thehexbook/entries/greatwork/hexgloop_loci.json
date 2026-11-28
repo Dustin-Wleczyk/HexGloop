@@ -1,0 +1,77 @@
+{
+  "category": "hexcasting:greatwork",
+  "condition": {
+    "advancement": "hexcasting:enlightenment",
+    "flag": "mod:hexgloop",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "hexgloop:mirror_pedestal"
+  },
+  "id": "hexcasting:greatwork/hexgloop_loci",
+  "load_condition": {
+    "mod_id": "hexgloop",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hexgloop.entry.loci",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexgloop.greatwork.loci.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "gloopy_slate_chest",
+      "item": {
+        "id": "hexgloop:gloopy_slate_chest"
+      },
+      "text": "guide.hexgloop.greatwork.loci.1.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "pedestal",
+      "item": {
+        "id": "hexgloop:pedestal"
+      },
+      "text": "guide.hexgloop.greatwork.loci.2.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "mirror_pedestal",
+      "item": {
+        "id": "hexgloop:mirror_pedestal"
+      },
+      "text": "guide.hexgloop.greatwork.loci.3.text",
+      "title": "",
+      "type": "modonomicon:spotlight"
+    }
+  ],
+  "sort_number": 4,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

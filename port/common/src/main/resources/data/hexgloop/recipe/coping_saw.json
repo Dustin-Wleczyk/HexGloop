@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " SD",
+    "SD ",
+    "T  "
+  ],
+  "key": {
+    "S": "hexcasting:slate",
+    "D": "hexcasting:amethyst_dust",
+    "T": "minecraft:stick"
+  },
+  "result": {
+    "id": "hexgloop:coping_saw"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IGF",
+    "I G",
+    "NII"
+  ],
+  "key": {
+    "F": "hexcasting:focus",
+    "I": "minecraft:iron_nugget",
+    "G": "minecraft:gold_ingot",
+    "N": "minecraft:netherite_ingot"
+  },
+  "result": {
+    "id": "hexgloop:focal_ring"
+  }
+}

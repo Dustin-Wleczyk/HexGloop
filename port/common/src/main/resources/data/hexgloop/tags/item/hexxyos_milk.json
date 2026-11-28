@@ -1,0 +1,17 @@
+{
+  "values": [
+    "minecraft:milk_bucket",
+    {
+      "id": "#c:milks",
+      "required": false
+    },
+    {
+      "id": "#forge:milk",
+      "required": false
+    },
+    {
+      "id": "#forge:milks",
+      "required": false
+    }
+  ]
+}

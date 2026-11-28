@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "G G",
+    "DFD"
+  ],
+  "key": {
+    "F": "hexcasting:focus",
+    "G": "minecraft:gold_nugget",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "hexgloop:focal_pendant"
+  }
+}

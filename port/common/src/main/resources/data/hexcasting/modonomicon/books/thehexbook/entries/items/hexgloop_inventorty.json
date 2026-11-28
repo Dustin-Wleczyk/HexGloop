@@ -1,0 +1,145 @@
+{
+  "id": "hexcasting:items/hexgloop_inventorty",
+  "type": "modonomicon:content",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:inventorty"
+  },
+  "name": "item.hexgloop.inventorty",
+  "sort_number": 11,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "id": "page_0",
+      "type": "modonomicon:text",
+      "text": "guide.hexgloop.inventorty.0",
+      "title": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "id": "page_1",
+      "type": "modonomicon:text",
+      "text": "guide.hexgloop.inventorty.1",
+      "title": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "id": "recipe",
+      "type": "modonomicon:crafting_recipe",
+      "text": "guide.hexgloop.inventorty.2",
+      "recipe_id_1": "hexgloop:inventorty",
+      "title1": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:craft/inventorty",
+      "op_id": "hexgloop:craft/inventorty",
+      "input": "entity, [pattern]",
+      "output": "",
+      "text": "guide.hexgloop.inventorty.3",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:torty_transfer",
+      "op_id": "hexgloop:torty_transfer",
+      "input": "slot, slot | null, num",
+      "output": "num, entity?",
+      "text": "guide.hexgloop.inventorty.4",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:torty_count",
+      "op_id": "hexgloop:torty_count",
+      "input": "slot",
+      "output": "num",
+      "text": "guide.hexgloop.inventorty.5",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:torty_max_count",
+      "op_id": "hexgloop:torty_max_count",
+      "input": "slot",
+      "output": "num",
+      "text": "guide.hexgloop.inventorty.6",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:torty_inv_sizes",
+      "op_id": "hexgloop:torty_inv_sizes",
+      "input": "",
+      "output": "[num]",
+      "text": "guide.hexgloop.inventorty.8",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:torty_get_type",
+      "op_id": "hexgloop:torty_get_type",
+      "input": "slot",
+      "output": "itemtype | null",
+      "text": "guide.hexgloop.inventorty.7",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:moreiotas"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:torty_inv_names",
+      "op_id": "hexgloop:torty_inv_names",
+      "input": "",
+      "output": "[string]",
+      "text": "guide.hexgloop.inventorty.9",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:moreiotas"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " FM",
+    " WF",
+    "S  "
+  ],
+  "key": {
+    "M": "hexgloop:mept_log",
+    "F": "#hexgloop:staff_feathers",
+    "W": "#minecraft:planks",
+    "S": "minecraft:stick"
+  },
+  "result": {
+    "id": "hexgloop:owl_staff"
+  }
+}

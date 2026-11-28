@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " PM",
+    " WP",
+    "P  "
+  ],
+  "key": {
+    "M": "hexgloop:mept_log",
+    "P": "minecraft:phantom_membrane",
+    "W": "#minecraft:planks"
+  },
+  "result": {
+    "id": "hexgloop:ghost_staff"
+  }
+}

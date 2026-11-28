@@ -1,0 +1,57 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:has_component",
+    "component": "hexcasting:patterns",
+    "on_false": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:frog/variant",
+      "cases": [
+        {
+          "when": "minecraft:cold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "hexgloop:item/frog/green"
+          }
+        },
+        {
+          "when": "minecraft:warm",
+          "model": {
+            "type": "minecraft:model",
+            "model": "hexgloop:item/frog/white"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "hexgloop:item/frog/orange"
+      }
+    },
+    "on_true": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:frog/variant",
+      "cases": [
+        {
+          "when": "minecraft:cold",
+          "model": {
+            "type": "minecraft:model",
+            "model": "hexgloop:item/frog/hat/green"
+          }
+        },
+        {
+          "when": "minecraft:warm",
+          "model": {
+            "type": "minecraft:model",
+            "model": "hexgloop:item/frog/hat/white"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "hexgloop:item/frog/hat/orange"
+      }
+    }
+  }
+}

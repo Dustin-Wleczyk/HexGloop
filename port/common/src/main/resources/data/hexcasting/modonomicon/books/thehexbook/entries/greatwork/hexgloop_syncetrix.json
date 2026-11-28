@@ -1,0 +1,47 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:greatwork/hexgloop_syncetrix",
+  "name": "block.hexgloop.syncetrix",
+  "category": "hexcasting:greatwork",
+  "icon": {
+    "id": "hexgloop:syncetrix"
+  },
+  "sort_number": 6,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:enlightenment",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": true,
+  "load_condition": {
+    "type": "modonomicon:mod_loaded",
+    "mod_id": "hexgloop"
+  },
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "description",
+      "text": "hexgloop.page.syncetrix.0",
+      "title": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipe",
+      "title1": "",
+      "recipe_id_1": "hexgloop:syncetrix",
+      "text": "hexgloop.page.syncetrix.1",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ]
+}

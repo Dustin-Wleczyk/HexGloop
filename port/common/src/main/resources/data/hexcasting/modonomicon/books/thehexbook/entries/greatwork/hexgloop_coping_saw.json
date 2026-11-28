@@ -1,0 +1,47 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:greatwork/hexgloop_coping_saw",
+  "category": "hexcasting:greatwork",
+  "name": "item.hexgloop.coping_saw",
+  "icon": {
+    "id": "hexgloop:coping_saw"
+  },
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:enlightenment",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": true,
+  "load_condition": {
+    "type": "modonomicon:mod_loaded",
+    "mod_id": "hexgloop"
+  },
+  "sort_number": 8,
+  "x": 0,
+  "y": 0,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "description",
+      "title": "",
+      "text": "hexgloop.page.coping_saw.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipe",
+      "title1": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:coping_saw",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ]
+}

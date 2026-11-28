@@ -1,0 +1,9 @@
+{
+  "addVillagerNbt": true,
+  "ingredient": "hexgloop:empty_jar",
+  "result": "hexgloop:mind_jar",
+  "type": "hexgloop:item_flaying",
+  "villagerIn": {
+    "minLevel": 1
+  }
+}

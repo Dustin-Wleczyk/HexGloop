@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " HC",
+    " BH",
+    "H  "
+  ],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "B": "minecraft:honey_block",
+    "H": "minecraft:honeycomb"
+  },
+  "result": {
+    "id": "hexgloop:bee_staff"
+  }
+}

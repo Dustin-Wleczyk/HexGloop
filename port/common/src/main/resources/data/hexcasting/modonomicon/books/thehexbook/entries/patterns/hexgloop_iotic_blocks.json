@@ -1,0 +1,87 @@
+{
+  "category": "hexcasting:patterns",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:bookshelf"
+  },
+  "id": "hexcasting:patterns/hexgloop_iotic_blocks",
+  "load_condition": {
+    "mod_id": "hexgloop",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hexgloop.entry.iotic_blocks",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "page_0",
+      "text": "guide.hexgloop.patterns.iotic_blocks.0.text",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:block_read",
+      "input": "guide.hexgloop.patterns.iotic_blocks.1.input",
+      "op_id": "hexgloop:block_read",
+      "output": "guide.hexgloop.patterns.iotic_blocks.1.output",
+      "text": "guide.hexgloop.patterns.iotic_blocks.1.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:block_write",
+      "input": "guide.hexgloop.patterns.iotic_blocks.2.input",
+      "op_id": "hexgloop:block_write",
+      "output": "",
+      "text": "guide.hexgloop.patterns.iotic_blocks.2.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:can_block_read",
+      "input": "guide.hexgloop.patterns.iotic_blocks.3.input",
+      "op_id": "hexgloop:can_block_read",
+      "output": "guide.hexgloop.patterns.iotic_blocks.3.output",
+      "text": "guide.hexgloop.patterns.iotic_blocks.3.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:can_block_write",
+      "input": "guide.hexgloop.patterns.iotic_blocks.4.input",
+      "op_id": "hexgloop:can_block_write",
+      "output": "guide.hexgloop.patterns.iotic_blocks.4.output",
+      "text": "guide.hexgloop.patterns.iotic_blocks.4.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 7,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

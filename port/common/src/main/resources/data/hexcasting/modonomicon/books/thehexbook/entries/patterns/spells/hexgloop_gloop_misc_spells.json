@@ -1,0 +1,50 @@
+{
+  "category": "hexcasting:patterns/spells",
+  "condition": {
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop",
+    "type": "hexcasting:guide_visibility"
+  },
+  "hide_while_locked": true,
+  "icon": {
+    "id": "minecraft:dispenser"
+  },
+  "id": "hexcasting:patterns/spells/hexgloop_gloop_misc_spells",
+  "load_condition": {
+    "mod_id": "hexgloop",
+    "type": "modonomicon:mod_loaded"
+  },
+  "name": "hexgloop.entry.gloop_misc_spells",
+  "pages": [
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:dispense",
+      "input": "guide.hexgloop.patterns.spells.gloop_misc_spells.0.input",
+      "op_id": "hexgloop:dispense",
+      "output": "",
+      "text": "guide.hexgloop.patterns.spells.gloop_misc_spells.0.text",
+      "type": "hexcasting:pattern"
+    },
+    {
+      "condition": {
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop",
+        "type": "hexcasting:guide_visibility"
+      },
+      "id": "hexgloop:stonecut",
+      "input": "guide.hexgloop.patterns.spells.gloop_misc_spells.1.input",
+      "op_id": "hexgloop:stonecut",
+      "output": "",
+      "text": "guide.hexgloop.patterns.spells.gloop_misc_spells.1.text",
+      "type": "hexcasting:pattern"
+    }
+  ],
+  "sort_number": 2,
+  "type": "modonomicon:content",
+  "x": 0,
+  "y": 0
+}

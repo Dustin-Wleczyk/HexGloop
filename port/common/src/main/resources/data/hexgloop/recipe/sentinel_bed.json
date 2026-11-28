@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WWW",
+    "CLC",
+    "SSS"
+  ],
+  "key": {
+    "W": "#hexgloop:sentinel_bed_wool",
+    "C": "hexcasting:charged_amethyst",
+    "L": "minecraft:lodestone",
+    "S": "hexcasting:slate_block"
+  },
+  "result": {
+    "id": "hexgloop:sentinel_bed"
+  }
+}

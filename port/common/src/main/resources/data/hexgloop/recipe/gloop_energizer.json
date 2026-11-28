@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "NCN",
+    "CBC",
+    "SNS"
+  ],
+  "key": {
+    "N": "minecraft:netherite_scrap",
+    "C": "hexcasting:charged_amethyst",
+    "B": "minecraft:blast_furnace",
+    "S": "hexcasting:slate_block"
+  },
+  "result": {
+    "id": "hexgloop:gloop_energizer"
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_gloopifact",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:gloopifact"
+  },
+  "name": "item.hexgloop.gloopifact",
+  "sort_number": 10,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "page_0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "text": "guide.hexgloop.gloopifact.0",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "page_1",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "text": "guide.hexgloop.gloopifact.1",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipe",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "recipe_id_1": "hexgloop:gloopifact",
+      "text": "",
+      "title1": ""
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:craft/gloopifact",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "op_id": "hexgloop:craft/gloopifact",
+      "input": "entity, [pattern]",
+      "output": "",
+      "text": "guide.hexgloop.gloopifact.3"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:gloopimind_upload",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "op_id": "hexgloop:gloopimind_upload",
+      "input": "",
+      "output": "",
+      "text": "guide.hexgloop.gloopifact.4"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:gloopimind_download",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "op_id": "hexgloop:gloopimind_download",
+      "input": "",
+      "output": "",
+      "text": "guide.hexgloop.gloopifact.5"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:gloopifact_read",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "op_id": "hexgloop:gloopifact_read",
+      "input": "",
+      "output": "any",
+      "text": "guide.hexgloop.gloopifact.6"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:gloopifact_write",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "op_id": "hexgloop:gloopifact_write",
+      "input": "any",
+      "output": "",
+      "text": "guide.hexgloop.gloopifact.7"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:gloopifact_check_read",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "op_id": "hexgloop:gloopifact_check_read",
+      "input": "",
+      "output": "bool",
+      "text": "guide.hexgloop.gloopifact.8"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:gloopifact_check_write",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "op_id": "hexgloop:gloopifact_check_write",
+      "input": "any",
+      "output": "bool",
+      "text": "guide.hexgloop.gloopifact.9"
+    }
+  ]
+}

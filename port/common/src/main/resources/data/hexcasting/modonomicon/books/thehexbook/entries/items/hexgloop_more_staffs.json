@@ -1,0 +1,147 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_more_staffs",
+  "category": "hexcasting:items",
+  "name": "hexgloop.entry.more_staffs",
+  "icon": {
+    "id": "hexgloop:blaze_staff"
+  },
+  "sort_number": 5,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "description",
+      "title": "",
+      "text": "hexgloop.page.more_staffs.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipes_1",
+      "title1": "",
+      "title2": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:staffs/carrot_staff",
+      "recipe_id_2": "hexgloop:staffs/bee_staff",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipes_2",
+      "title1": "",
+      "title2": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:staffs/bone_staff",
+      "recipe_id_2": "hexgloop:staffs/quartz_staff",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipes_3",
+      "title1": "",
+      "title2": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:staffs/ice_staff",
+      "recipe_id_2": "hexgloop:staffs/blaze_staff",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipes_4",
+      "title1": "",
+      "title2": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:staffs/wither_staff",
+      "recipe_id_2": "hexgloop:staffs/rod_staff",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipes_5",
+      "title1": "",
+      "title2": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:staffs/longinus_staff",
+      "recipe_id_2": "hexgloop:staffs/celestial_staff",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipes_6",
+      "title1": "",
+      "title2": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:staffs/pumpkin_staff",
+      "recipe_id_2": "hexgloop:staffs/menorah_staff",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipes_7",
+      "title1": "",
+      "title2": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:staffs/candy_cane_staff",
+      "recipe_id_2": "hexgloop:staffs/christmas_tree_staff",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "recipes_8",
+      "title1": "",
+      "title2": "",
+      "text": "",
+      "recipe_id_1": "hexgloop:staffs/owl_staff",
+      "recipe_id_2": "hexgloop:staffs/ghost_staff",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ],
+  "load_condition": {
+    "type": "modonomicon:mod_loaded",
+    "mod_id": "hexgloop"
+  }
+}

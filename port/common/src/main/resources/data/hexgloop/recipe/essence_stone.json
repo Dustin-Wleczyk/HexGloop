@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " SD",
+    "SAS",
+    "DS "
+  ],
+  "key": {
+    "S": "hexcasting:slate",
+    "D": "hexcasting:amethyst_dust",
+    "A": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "id": "hexgloop:essence_stone"
+  }
+}

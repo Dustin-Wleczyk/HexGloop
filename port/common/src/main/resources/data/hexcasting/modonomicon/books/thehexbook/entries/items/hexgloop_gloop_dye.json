@@ -1,0 +1,43 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_gloop_dye",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:gloop_dye"
+  },
+  "name": "hexgloop.entry.gloop_dye",
+  "sort_number": 10,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "id": "page_0",
+      "text": "guide.hexgloop.gloop_dye.0",
+      "title": "",
+      "type": "modonomicon:text"
+    },
+    {
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "id": "page_1",
+      "text": "guide.hexgloop.gloop_dye.1",
+      "title1": "",
+      "recipe_id_1": "hexgloop:gloop_dye_item",
+      "type": "modonomicon:crafting_recipe"
+    }
+  ]
+}

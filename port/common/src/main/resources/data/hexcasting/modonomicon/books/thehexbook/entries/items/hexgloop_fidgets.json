@@ -1,0 +1,71 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_fidgets",
+  "category": "hexcasting:items",
+  "name": "hexgloop.entry.fidgets",
+  "icon": {
+    "id": "hexgloop:rainbow_amogus_fidget"
+  },
+  "sort_number": 9,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "load_condition": {
+    "type": "modonomicon:mod_loaded",
+    "mod_id": "hexgloop"
+  },
+  "pages": [
+    {
+      "text": "hexgloop.page.fidgets.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "modonomicon:text",
+      "id": "description",
+      "title": ""
+    },
+    {
+      "text": "hexgloop.page.fidgets.pen",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "modonomicon:crafting_recipe",
+      "id": "pen",
+      "title1": "",
+      "recipe_id_1": "hexgloop:pen_fidget"
+    },
+    {
+      "text": "hexgloop.page.fidgets.dreidel",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "modonomicon:crafting_recipe",
+      "id": "dreidel",
+      "title1": "",
+      "recipe_id_1": "hexgloop:dreidel_fidget"
+    },
+    {
+      "text": "hexgloop.page.fidgets.amogus",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "modonomicon:crafting_recipe",
+      "id": "amogus",
+      "title1": "",
+      "recipe_id_1": "hexgloop:amogus_fidget"
+    }
+  ]
+}

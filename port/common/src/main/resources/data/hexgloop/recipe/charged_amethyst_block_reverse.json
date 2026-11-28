@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C"
+  ],
+  "key": {
+    "C": "hexgloop:charged_amethyst_block"
+  },
+  "result": {
+    "count": 9,
+    "id": "hexcasting:charged_amethyst"
+  }
+}

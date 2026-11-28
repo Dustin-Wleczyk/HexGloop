@@ -1,0 +1,28 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "hexgloop:has_essence",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "hexgloop:item/essence_stone"
+    },
+    "on_true": {
+      "type": "minecraft:model",
+      "model": "hexgloop:item/essence_stone_activated",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": -1
+        },
+        {
+          "type": "hexgloop:essence_stone",
+          "secondary": false
+        },
+        {
+          "type": "hexgloop:essence_stone",
+          "secondary": true
+        }
+      ]
+    }
+  }
+}

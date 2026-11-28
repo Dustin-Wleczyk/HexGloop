@@ -1,0 +1,16 @@
+{
+  "pools": [
+    {
+      "condition": "minecraft:tool/can_silk_touch",
+      "entries": [
+        {
+          "name": "hexgloop:hexxed_glass",
+          "type": "minecraft:item"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "hexgloop:blocks/hexxed_glass",
+  "type": "minecraft:block"
+}

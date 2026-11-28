@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GFG",
+    "NGN",
+    " M "
+  ],
+  "key": {
+    "G": "hexgloop:gloop",
+    "F": "hexcasting:focus",
+    "N": "minecraft:netherite_ingot",
+    "M": "#c:music_discs"
+  },
+  "result": {
+    "id": "hexgloop:gloopifact"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0-dev.551b2deca384/hexcasting-1.0.0-dev.551b2deca384.jar",
+    "sha256": "551b2deca384a831e313b2edeb4b32c225855ae9ed24adde4951932311bdc91f"
+  },
+  {
+    "scope": "pinned-base",
+    "coordinate": "at.petrak.hexcasting:hexcasting:1.0.0-dev.551b2deca384",
+    "path": "at/petrak/hexcasting/hexcasting/1.0.0-dev.551b2deca384/hexcasting-1.0.0-dev.551b2deca384.pom",
+    "sha256": "0c715be5e90ca42a64c26230c53e548bbabe56832ed2cfca5aea934956088dba"
+  },
+  {
+    "scope": "hexgloop-runtime",
+    "coordinate": "com.samsthenerd.wnboi:wnboi-neoforge:0.0.4+26.3.1.sha256-763f02b05108",
+    "path": "com/samsthenerd/wnboi/wnboi-neoforge/0.0.4+26.3.1.sha256-763f02b05108/wnboi-neoforge-0.0.4+26.3.1.sha256-763f02b05108.jar",
+    "sha256": "763f02b0510847308858f28425a0f9983041eeb2554f756c687f8effbbc1521a"
+  },
+  {
+    "scope": "hexgloop-runtime",
+    "coordinate": "com.samsthenerd.wnboi:wnboi-neoforge:0.0.4+26.3.1.sha256-763f02b05108",
+    "path": "com/samsthenerd/wnboi/wnboi-neoforge/0.0.4+26.3.1.sha256-763f02b05108/wnboi-neoforge-0.0.4+26.3.1.sha256-763f02b05108.pom",
+    "sha256": "22743867349884bd71f3c90becba3cd8ae0113253d6bfde68325e58a64e4d48e"
+  },
+  {
+    "scope": "hexgloop-runtime",
+    "coordinate": "com.klikli_dev:modonomicon-26.3-neoforge:2.23.1",
+    "path": "com/klikli_dev/modonomicon-26.3-neoforge/2.23.1/modonomicon-26.3-neoforge-2.23.1.jar",
+    "sha256": "778e4434554cc31a06eafe782901044231a24e9e3370155a196382262ef94316"
+  },
+  {
+    "scope": "hexgloop-runtime",
+    "coordinate": "com.klikli_dev:modonomicon-26.3-neoforge:2.23.1",
+    "path": "com/klikli_dev/modonomicon-26.3-neoforge/2.23.1/modonomicon-26.3-neoforge-2.23.1.pom",
+    "sha256": "3e8d821791505b2aac24081e83b7be5e82f1260dd0886e14bd235f1589546f7d"
+  }
+]

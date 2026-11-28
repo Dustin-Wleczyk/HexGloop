@@ -1,0 +1,61 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:patterns/spells/hexgloop_truename_protection",
+  "category": "hexcasting:patterns/spells",
+  "name": "hexgloop.entry.truename_protection",
+  "icon": {
+    "id": "minecraft:totem_of_undying"
+  },
+  "sort_number": 2,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "load_condition": {
+    "type": "modonomicon:mod_loaded",
+    "mod_id": "hexgloop"
+  },
+  "pages": [
+    {
+      "text": "hexgloop.page.truename_protection.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "modonomicon:text",
+      "id": "description",
+      "title": ""
+    },
+    {
+      "text": "hexgloop.page.truename_protection.1",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:clear_truename",
+      "op_id": "hexgloop:clear_truename",
+      "input": "",
+      "output": ""
+    },
+    {
+      "text": "hexgloop.page.truename_protection.2",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:truename_agree_eula",
+      "op_id": "hexgloop:truename_agree_eula",
+      "input": "",
+      "output": ""
+    }
+  ]
+}

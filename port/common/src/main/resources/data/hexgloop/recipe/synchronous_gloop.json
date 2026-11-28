@@ -1,0 +1,19 @@
+{
+  "type": "hexgloop:data_glooping",
+  "ingredients": [
+    {
+      "ingredient": "hexcasting:charged_amethyst",
+      "count": 3
+    },
+    {
+      "ingredient": "minecraft:slime_ball",
+      "count": 3
+    },
+    {
+      "ingredient": "minecraft:ender_pearl",
+      "count": 1
+    }
+  ],
+  "result": "hexgloop:synchronous_gloop",
+  "priority": 5
+}

@@ -1,0 +1,47 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_casting_potion",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:casting_potion"
+  },
+  "name": "item.hexgloop.casting_potion",
+  "sort_number": 15,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "type": "modonomicon:spotlight",
+      "id": "potion",
+      "item": {
+        "id": "hexgloop:casting_potion"
+      },
+      "text": "guide.hexgloop.casting_potion.0",
+      "title": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:craft/potion",
+      "op_id": "hexgloop:craft/potion",
+      "input": "entity, [pattern]",
+      "output": "",
+      "text": "guide.hexgloop.casting_potion.1",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ]
+}

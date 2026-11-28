@@ -1,0 +1,42 @@
+{
+  "model": {
+    "type": "minecraft:condition",
+    "property": "minecraft:has_component",
+    "component": "hexcasting:iota",
+    "on_false": {
+      "type": "minecraft:model",
+      "model": "hexgloop:item/focal_ring"
+    },
+    "on_true": {
+      "type": "minecraft:condition",
+      "property": "minecraft:has_component",
+      "component": "hexcasting:sealed",
+      "on_true": {
+        "type": "minecraft:model",
+        "model": "hexgloop:item/focal_ring_sealed",
+        "tints": [
+          {
+            "type": "minecraft:constant",
+            "value": 16777215
+          },
+          {
+            "type": "hexcasting:iota"
+          }
+        ]
+      },
+      "on_false": {
+        "type": "minecraft:model",
+        "model": "hexgloop:item/focal_ring_filled",
+        "tints": [
+          {
+            "type": "minecraft:constant",
+            "value": 16777215
+          },
+          {
+            "type": "hexcasting:iota"
+          }
+        ]
+      }
+    }
+  }
+}

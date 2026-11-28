@@ -1,0 +1,16 @@
+{
+  "key": {
+    "D": "hexcasting:amethyst_dust",
+    "I": "minecraft:iron_bars"
+  },
+  "pattern": [
+    " D ",
+    "DID",
+    " D "
+  ],
+  "result": {
+    "count": 4,
+    "id": "hexgloop:enlightenment_bridge"
+  },
+  "type": "minecraft:crafting_shaped"
+}

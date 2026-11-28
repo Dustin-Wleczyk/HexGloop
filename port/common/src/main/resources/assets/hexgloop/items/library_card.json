@@ -1,0 +1,40 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "hexgloop:dimension",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "hexgloop:item/library_card"
+    },
+    "entries": [
+      {
+        "threshold": 0.01,
+        "model": {
+          "type": "minecraft:model",
+          "model": "hexgloop:item/library_card/overworld"
+        }
+      },
+      {
+        "threshold": 0.02,
+        "model": {
+          "type": "minecraft:model",
+          "model": "hexgloop:item/library_card/nether"
+        }
+      },
+      {
+        "threshold": 0.03,
+        "model": {
+          "type": "minecraft:model",
+          "model": "hexgloop:item/library_card/end"
+        }
+      },
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "hexgloop:item/library_card/generic"
+        }
+      }
+    ]
+  }
+}

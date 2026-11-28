@@ -1,0 +1,62 @@
+{
+  "model": {
+    "type": "minecraft:range_dispatch",
+    "property": "hexgloop:covered_spellbook_page",
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "hexgloop:item/dyebook/base",
+      "tints": [
+        {
+          "type": "minecraft:constant",
+          "value": -1
+        },
+        {
+          "type": "minecraft:dye",
+          "default": -6265536
+        }
+      ]
+    },
+    "entries": [
+      {
+        "threshold": 1,
+        "model": {
+          "type": "minecraft:model",
+          "model": "hexgloop:item/dyebook/filled",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": -1
+            },
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            },
+            {
+              "type": "hexcasting:iota"
+            }
+          ]
+        }
+      },
+      {
+        "threshold": 2,
+        "model": {
+          "type": "minecraft:model",
+          "model": "hexgloop:item/dyebook/sealed",
+          "tints": [
+            {
+              "type": "minecraft:constant",
+              "value": -1
+            },
+            {
+              "type": "minecraft:dye",
+              "default": -6265536
+            },
+            {
+              "type": "hexcasting:iota"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

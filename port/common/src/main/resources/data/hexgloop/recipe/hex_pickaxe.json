@@ -1,0 +1,9 @@
+{
+  "type": "hexgloop:item_flaying",
+  "ingredient": "minecraft:netherite_pickaxe",
+  "result": "hexgloop:hex_pickaxe",
+  "villagerIn": {
+    "minLevel": 3,
+    "profession": "minecraft:toolsmith"
+  }
+}

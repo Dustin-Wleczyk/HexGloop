@@ -1,0 +1,43 @@
+{
+  "id": "hexcasting:items/hexgloop_hand_mirror",
+  "type": "modonomicon:content",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:hand_mirror"
+  },
+  "name": "item.hexgloop.hand_mirror",
+  "sort_number": 12,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "id": "description",
+      "type": "modonomicon:text",
+      "text": "guide.hexgloop.hand_mirror.description",
+      "title": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "id": "recipe",
+      "type": "modonomicon:crafting_recipe",
+      "recipe_id_1": "hexgloop:hand_mirror",
+      "text": "",
+      "title1": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ]
+}

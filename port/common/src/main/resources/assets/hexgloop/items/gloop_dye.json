@@ -1,0 +1,15 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "hexgloop:item/gloop_dye",
+    "tints": [
+      {
+        "type": "hexgloop:gloop_dye"
+      },
+      {
+        "type": "minecraft:constant",
+        "value": 16777215
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "package": "com.samsthenerd.hexgloop.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "LightningGlooping",
+    "ItemFlaying",
+    "HexxedGlassRaycasts", "CastingVibration",
+    "MirroredCastingHands", "HandMirrorMining", "HandMirrorCombat", "HandMirrorUsingItem", "AthenaMishaps", "GloopPatternSelection", "CatSentinelBed",
+    "DispenserAccess", "CastingRingAccess", "CopingSawOvercast",
+    "CasterCoinRead", "CasterCoinReadIntoParens", "CasterCoinWrite", "UndulatorCircles", "UndulatorImpetus",
+    "SyncetrixCircles", "AcceleratorCircles", "AcceleratorImpetus", "SlateInscriberPlacement", "SlateChestCircleStacks", "SlateChestWithdrawal", "LegacyMindOrchard", "TruenameWriteWarning",
+    "TruenameEntityReference", "TruenameReferenceCodec", "TruenameClericBinding",
+    "TruenameClericVersion", "TruenameClericCast", "TruenameWispOwner", "AkashicLibraryCardReads"
+  ],
+  "client": ["CastingRingGrid", "CastingNotebookLayers", "LearnedGuideGlyphs"],
+  "mixinextras": {"minVersion": "0.5.0"},
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

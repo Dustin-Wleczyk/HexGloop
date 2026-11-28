@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " WC",
+    " SW",
+    "S  "
+  ],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "S": "minecraft:soul_soil",
+    "W": "minecraft:wither_skeleton_skull"
+  },
+  "result": {
+    "id": "hexgloop:wither_staff"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "L L",
+    "SWS",
+    "PPP"
+  ],
+  "key": {
+    "L": [
+      "minecraft:pearlescent_froglight",
+      "minecraft:verdant_froglight",
+      "minecraft:ochre_froglight"
+    ],
+    "P": "minecraft:lily_pad",
+    "S": "minecraft:slime_ball",
+    "W": "hexgloop:mept_log"
+  },
+  "result": {
+    "id": "hexgloop:casting_frog"
+  }
+}

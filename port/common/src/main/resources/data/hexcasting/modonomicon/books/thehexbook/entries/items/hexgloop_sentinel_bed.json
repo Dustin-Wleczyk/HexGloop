@@ -1,0 +1,32 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_sentinel_bed",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:sentinel_bed"
+  },
+  "name": "block.hexgloop.sentinel_bed",
+  "sort_number": 14,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "type": "modonomicon:crafting_recipe",
+      "id": "sentinel_bed",
+      "recipe_id_1": "hexgloop:sentinel_bed",
+      "text": "guide.hexgloop.sentinel_bed",
+      "title1": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ]
+}

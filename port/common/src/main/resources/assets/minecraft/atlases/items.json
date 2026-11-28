@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "hexgloop:entity/chest/slate_chest",
+      "sprite": "hexgloop:item/chest/slate_chest"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "hexgloop:entity/chest/gloopy_slate_chest",
+      "sprite": "hexgloop:item/chest/gloopy_slate_chest"
+    }
+  ]
+}

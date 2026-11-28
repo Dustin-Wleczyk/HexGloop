@@ -1,0 +1,17 @@
+{
+  "key": {
+    "B": "hexcasting:slate_block",
+    "G": "hexgloop:hexxed_glass",
+    "H": "minecraft:hopper",
+    "S": "hexgloop:synchronous_gloop"
+  },
+  "pattern": [
+    "BHB",
+    "GSG",
+    "BBB"
+  ],
+  "result": {
+    "id": "hexgloop:mirror_pedestal"
+  },
+  "type": "minecraft:crafting_shaped"
+}

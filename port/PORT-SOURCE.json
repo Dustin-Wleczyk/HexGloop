@@ -1,0 +1,20 @@
+{
+  "upstream": "https://github.com/SamsTheNerd/HexGloop.git",
+  "pinned_revision": "c2b5819a2c76e8a9f54c81807873e80066386ec6",
+  "original_notice_files": {
+    "LICENSE.txt": "e3a994d82e644b03a792a930f574002658412f62407f5fee083f2555c5f23118"
+  },
+  "target": {
+    "minecraft": "26.3",
+    "neoforge": "26.3.0.98",
+    "java": 25
+  },
+  "reference_rc3_jar": "hexgloop-1.19.2-0.2.1b+26.3.1.dev.sha256-ad1d31b4031e.jar",
+  "reference_rc3_sha256": "ad1d31b4031ebd472601a44dbbb91dd556dfcfb998147ca361eb5f141c03a182",
+  "upstream_author_attribution": "Unstated. Upstream credits samsthenerd.",
+  "locked_input_manifest": "dependency-lock.json",
+  "additional_packaged_notices": [
+    "COPYING",
+    "ASSET-CREDITS.md"
+  ]
+}

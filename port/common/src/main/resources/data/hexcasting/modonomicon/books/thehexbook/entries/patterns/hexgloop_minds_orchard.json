@@ -1,0 +1,61 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:patterns/hexgloop_minds_orchard",
+  "category": "hexcasting:patterns",
+  "name": "hexgloop.entry.minds_orchard",
+  "icon": {
+    "id": "minecraft:apple"
+  },
+  "sort_number": 7,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "load_condition": {
+    "type": "modonomicon:mod_loaded",
+    "mod_id": "hexgloop"
+  },
+  "pages": [
+    {
+      "text": "hexgloop.page.minds_orchard.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "modonomicon:text",
+      "id": "description",
+      "title": ""
+    },
+    {
+      "text": "hexgloop.page.minds_orchard.1",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:read_orchard",
+      "op_id": "hexgloop:read_orchard",
+      "input": "",
+      "output": "num"
+    },
+    {
+      "text": "hexgloop.page.minds_orchard.2",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:read_orchard_list",
+      "op_id": "hexgloop:read_orchard_list",
+      "input": "",
+      "output": "list"
+    }
+  ]
+}

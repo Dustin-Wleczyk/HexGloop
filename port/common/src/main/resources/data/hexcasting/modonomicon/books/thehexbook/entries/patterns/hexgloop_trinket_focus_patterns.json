@@ -1,0 +1,191 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:patterns/hexgloop_trinket_focus_patterns",
+  "category": "hexcasting:patterns",
+  "icon": {
+    "id": "hexgloop:focal_pendant"
+  },
+  "name": "hexgloop.entry.trinket_focus_patterns",
+  "sort_number": 7,
+  "x": 0,
+  "y": 0,
+  "load_condition": {
+    "type": "modonomicon:mod_loaded",
+    "mod_id": "curios"
+  },
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:curios"
+  },
+  "hide_while_locked": true,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "page_0",
+      "title": ""
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:read_pendant",
+      "input": "",
+      "output": "any",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.read_pendant",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:read_pendant"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:write_pendant",
+      "input": "any",
+      "output": "",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.write_pendant",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:write_pendant"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:check_read_pendant",
+      "input": "",
+      "output": "boolean",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.check_read_pendant",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:check_read_pendant"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:check_write_pendant",
+      "input": "",
+      "output": "any, boolean",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.check_write_pendant",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:check_write_pendant"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:read_ring",
+      "input": "",
+      "output": "any",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.read_ring",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:read_ring"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:write_ring",
+      "input": "any",
+      "output": "",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.write_ring",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:write_ring"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:read_left_ring",
+      "input": "",
+      "output": "any",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.read_left_ring",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:read_left_ring"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:write_left_ring",
+      "input": "any",
+      "output": "",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.write_left_ring",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:write_left_ring"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:read_right_ring",
+      "input": "",
+      "output": "any",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.read_right_ring",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:read_right_ring"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:write_right_ring",
+      "input": "any",
+      "output": "",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.write_right_ring",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:write_right_ring"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:check_read_ring",
+      "input": "",
+      "output": "boolean",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.check_read_ring",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:check_read_ring"
+    },
+    {
+      "type": "hexcasting:pattern",
+      "op_id": "hexgloop:check_write_ring",
+      "input": "any",
+      "output": "any, boolean",
+      "text": "guide.hexgloop.page.trinket_focus_patterns.check_write_ring",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:curios"
+      },
+      "id": "hexgloop:check_write_ring"
+    }
+  ]
+}

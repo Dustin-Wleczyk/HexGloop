@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "R ",
+    " C"
+  ],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "R": "minecraft:fishing_rod"
+  },
+  "result": {
+    "id": "hexgloop:rod_staff"
+  }
+}

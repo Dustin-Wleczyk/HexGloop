@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_dye",
+  "target": "hexgloop:covered_spellbook",
+  "dye": "#minecraft:dyes",
+  "result": {
+    "id": "hexgloop:covered_spellbook"
+  }
+}

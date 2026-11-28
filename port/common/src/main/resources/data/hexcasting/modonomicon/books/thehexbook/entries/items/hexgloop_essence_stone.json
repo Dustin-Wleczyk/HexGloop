@@ -1,0 +1,43 @@
+{
+  "id": "hexcasting:items/hexgloop_essence_stone",
+  "type": "modonomicon:content",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:essence_stone"
+  },
+  "name": "item.hexgloop.essence_stone",
+  "sort_number": 4,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "id": "description",
+      "type": "modonomicon:text",
+      "text": "hexgloop.page.essence_stone.0",
+      "title": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "id": "recipe",
+      "type": "modonomicon:crafting_recipe",
+      "recipe_id_1": "hexgloop:essence_stone",
+      "text": "",
+      "title1": "",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      }
+    }
+  ]
+}

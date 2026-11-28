@@ -1,0 +1,93 @@
+{
+  "type": "modonomicon:content",
+  "id": "hexcasting:items/hexgloop_hex_tools",
+  "category": "hexcasting:items",
+  "icon": {
+    "id": "hexgloop:hex_blade"
+  },
+  "name": "hexgloop.entry.hex_tools",
+  "sort_number": 13,
+  "x": 0,
+  "y": 0,
+  "condition": {
+    "type": "hexcasting:guide_visibility",
+    "advancement": "hexcasting:root",
+    "flag": "mod:hexgloop"
+  },
+  "hide_while_locked": false,
+  "pages": [
+    {
+      "type": "modonomicon:text",
+      "id": "charge",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "text": "guide.hexgloop.hex_blade.charge",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:text",
+      "id": "acquisition",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "text": "guide.hexgloop.hex_blade.acquisition",
+      "title": ""
+    },
+    {
+      "type": "modonomicon:spotlight",
+      "id": "blade",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "item": {
+        "id": "hexgloop:hex_blade"
+      },
+      "text": "guide.hexgloop.hex_blade.blade",
+      "title": ""
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:craft/hex_blade",
+      "op_id": "hexgloop:craft/hex_blade",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:root",
+        "flag": "mod:hexgloop"
+      },
+      "input": "entity, [pattern]",
+      "output": "",
+      "text": "guide.hexgloop.hex_blade.forge"
+    },
+    {
+      "type": "hexgloop:itemflay",
+      "id": "pickaxe",
+      "recipe": "hexgloop:hex_pickaxe",
+      "text": "hexgloop.page.hex_pickaxe.0",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop"
+      }
+    },
+    {
+      "type": "hexcasting:pattern",
+      "id": "hexgloop:craft/hex_pickaxe",
+      "op_id": "hexgloop:craft/hex_pickaxe",
+      "condition": {
+        "type": "hexcasting:guide_visibility",
+        "advancement": "hexcasting:enlightenment",
+        "flag": "mod:hexgloop"
+      },
+      "input": "entity, [pattern]",
+      "output": "",
+      "text": "hexgloop.page.hex_pickaxe.1"
+    }
+  ]
+}

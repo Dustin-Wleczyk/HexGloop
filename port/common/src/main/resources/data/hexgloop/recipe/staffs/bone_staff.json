@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " BC",
+    " KB",
+    "B  "
+  ],
+  "key": {
+    "C": "hexcasting:charged_amethyst",
+    "B": "minecraft:bone",
+    "K": "minecraft:bone_block"
+  },
+  "result": {
+    "id": "hexgloop:bone_staff"
+  }
+}

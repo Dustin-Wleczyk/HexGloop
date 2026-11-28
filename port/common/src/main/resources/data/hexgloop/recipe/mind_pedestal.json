@@ -1,0 +1,18 @@
+{
+  "key": {
+    "B": "hexcasting:slate_block",
+    "C": "minecraft:red_carpet",
+    "H": "minecraft:hopper",
+    "J": "hexgloop:empty_jar",
+    "S": "hexcasting:slate"
+  },
+  "pattern": [
+    "BCB",
+    "SHS",
+    "BJB"
+  ],
+  "result": {
+    "id": "hexgloop:mind_pedestal"
+  },
+  "type": "minecraft:crafting_shaped"
+}
