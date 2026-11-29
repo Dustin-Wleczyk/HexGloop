@@ -493,7 +493,7 @@ public final class HexGloop {
             ACTIONS.register("stringify_mishap", () -> new ActionRegistryEntry(
                     HexPattern.fromAngleString("dweaqqqqd", HexDir.SOUTH_EAST), Athena.Describe.INSTANCE));
             ACTIONS.register("torty_get_type", () -> new ActionRegistryEntry(
-                    HexPattern.fromAngleString("qwaeawqaqded", HexDir.NORTH_EAST), InventortySlotType.INSTANCE));
+                    HexPattern.fromAngleString("qwaeawqaqdedw", HexDir.NORTH_EAST), InventortySlotType.INSTANCE));
             ACTIONS.register("torty_inv_names", () -> new ActionRegistryEntry(
                     HexPattern.fromAngleString("waeaeaeawa", HexDir.EAST), InventortyInventoryNames.INSTANCE));
             ACTIONS.register("get_tags", () -> new ActionRegistryEntry(

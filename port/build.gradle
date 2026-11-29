@@ -13,7 +13,7 @@ tasks.named('compileKotlin') {
 }
 dependencies {
     compileOnly project('common')
-    compileOnly 'com.samsthenerd.wnboi:wnboi-neoforge:0.0.4+26.3.1.sha256-763f02b05108'
+    compileOnly 'com.samsthenerd.wnboi:wnboi-neoforge:0.0.4+26.3.1.r34.befe6b72798e'
 }
 neoForge.mods.named('hexgloop') { sourceSet commonSources }
 tasks.named('jar', Jar) {

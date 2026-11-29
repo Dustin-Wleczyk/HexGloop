@@ -8,6 +8,11 @@
     "hexgloop:syncetrix",
     "hexgloop:accelerator",
     "hexgloop:slate_chest",
-    "hexgloop:gloopy_slate_chest"
+    "hexgloop:gloopy_slate_chest",
+    "hexgloop:pedestal",
+    "hexgloop:mirror_pedestal",
+    "hexgloop:mind_pedestal",
+    "hexgloop:slate_lamp",
+    "hexgloop:enlightenment_bridge"
   ]
 }
