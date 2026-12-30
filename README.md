@@ -29,7 +29,7 @@ Curios `17.0.2+26.3` is available for a separately tested Minecraft 26.3 profile
 
 ### Pinned local build and verification inputs
 
-- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r35.2c710261421d` (pinned-base)
+- `at.petrak.hexcasting:hexcasting:1.0.0+26.3.r35.8c7ca0dc8cf1` (pinned-base)
 - `com.klikli_dev:modonomicon-26.3-neoforge:2.23.1` (hexgloop-runtime)
 - `com.samsthenerd.wnboi:wnboi-neoforge:0.0.4+26.3.1.r34.befe6b72798e` (hexgloop-runtime)
 
