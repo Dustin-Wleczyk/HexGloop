@@ -1,6 +1,0 @@
-{
-    "parent": "block/cube_all",
-    "textures": {
-        "all": "hexgloop:block/charged_amethyst_block"
-    }
-}

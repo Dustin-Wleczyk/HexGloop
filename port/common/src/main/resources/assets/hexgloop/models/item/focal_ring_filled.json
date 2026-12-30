@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "hexgloop:item/focalring/unsealed_base",
-    "layer1": "hexgloop:item/focalring/unsealed_overlay"
-  }
-}

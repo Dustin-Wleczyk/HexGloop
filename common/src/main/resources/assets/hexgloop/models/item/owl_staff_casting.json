@@ -1,6 +1,6 @@
 {
-    "parent": "minecraft:item/handheld_rod",
-    "textures": {
-        "layer0": "hexgloop:item/morestaffs/owl_casting"
-    }
+  "parent": "minecraft:item/handheld_rod",
+  "textures": {
+    "layer0": "hexgloop:item/morestaffs/owl_casting"
   }
+}

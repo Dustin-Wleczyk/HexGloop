@@ -1,6 +1,6 @@
 {
-    "parent": "minecraft:item/handheld",
-    "textures": {
-      "layer0": "hexgloop:item/hexblade_full"
-    }
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "hexgloop:item/hexblade_full"
   }
+}

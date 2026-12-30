@@ -1,6 +1,13 @@
 {
-    "pack": {
-        "pack_format": 9,
-        "description": "Dyeable Hex Staffs"
-    }
+  "pack": {
+    "description": "Dyeable Hex Staffs",
+    "min_format": [
+      97,
+      1
+    ],
+    "max_format": [
+      121,
+      0
+    ]
+  }
 }

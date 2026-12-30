@@ -1,20 +1,6 @@
 {
-    "parent": "minecraft:item/generated",
-    "overrides": [
-      {
-        "model": "hexgloop:item/slate_canvas",
-        "predicate": {
-          "hexgloop:is_activated": 0.0
-        }
-      },
-      {
-        "model": "hexgloop:item/slate_canvas_filled",
-        "predicate": {
-          "hexgloop:is_activated": 1
-        }
-      }
-    ],
-    "textures": {
-      "layer0": "hexgloop:item/slate_canvas"
-    }
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hexgloop:item/slate_canvas"
   }
+}

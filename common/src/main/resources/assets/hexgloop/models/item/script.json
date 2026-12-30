@@ -1,20 +1,6 @@
 {
-    "parent": "minecraft:item/generated",
-    "overrides": [
-      {
-        "model": "hexgloop:item/script",
-        "predicate": {
-          "hexcasting:overlay_layer": 0.0
-        }
-      },
-      {
-        "model": "hexgloop:item/script_written",
-        "predicate": {
-          "hexcasting:overlay_layer": 1.0
-        }
-      }
-    ],
-    "textures": {
-      "layer0": "hexgloop:item/script/base"
-    }
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "hexgloop:item/script/base"
   }
+}
